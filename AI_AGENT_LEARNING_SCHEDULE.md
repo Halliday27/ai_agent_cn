@@ -219,6 +219,64 @@ Track metrics:
 Day 1:
 - Read Unit 1 and create first notes page
 
+---
+
+## 4) Daily Checklist Template (2 Hours/Day Track)
+
+Use this template every day for a focused 120-minute session.
+
+### Daily checklist (copy/paste)
+
+```md
+# Day [X] — 2-Hour AI Agents Study Checklist
+
+## Session goal (2–3 lines)
+- [ ] Write today's learning objective
+- [ ] Define one concrete output (notes, code, or experiment log)
+
+## 0:00–0:15 (15 min) — Review + warm-up
+- [ ] Review yesterday's notes
+- [ ] List 1–2 questions to answer today
+- [ ] Re-state the agent loop:
+  1) Understand goal
+  2) Think / plan
+  3) Use tools
+  4) Execute actions
+  5) Return result
+
+## 0:15–0:55 (40 min) — Learn new concept
+- [ ] Read/watch one focused concept from course material
+- [ ] Capture key terms in your own words (5 bullet points)
+- [ ] Write one “beginner explanation” as if teaching a friend
+
+## 0:55–1:35 (40 min) — Hands-on coding
+- [ ] Implement one small function related to today's concept
+- [ ] Test with at least 2 sample inputs
+- [ ] Log outputs and errors
+
+## 1:35–1:50 (15 min) — Micro project progress
+- [ ] Add one improvement to your weekly mini/final agent
+- [ ] Update README or notes with what changed
+
+## 1:50–2:00 (10 min) — Reflection + next step
+- [ ] Record: what worked / what was confusing
+- [ ] Write tomorrow's first task
+- [ ] Commit changes to git with a clear message
+
+## End-of-day deliverables
+- [ ] Notes updated (`notes/weekX_dayY.md`)
+- [ ] Code updated (`projects/...`)
+- [ ] Experiment log updated (`experiments/log.md`)
+```
+
+### Suggested weekly use (2h/day)
+
+- **Mon–Tue:** concept-heavy (more reading + note quality)
+- **Wed–Thu:** coding-heavy (tool use + loop execution)
+- **Fri:** integration day (combine planning + tool + output)
+- **Sat:** mini project milestone and cleanup
+- **Sun:** review, retrospective, and next-week planning
+
 Day 2:
 - Write “LLMs vs Agents” summary and examples
 
@@ -246,4 +304,3 @@ Day 7:
 - [ ] Add reflection/evaluation checklist
 - [ ] Run benchmark prompts and save outputs
 - [ ] Write capstone project proposal
-
